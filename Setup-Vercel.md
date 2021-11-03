@@ -1,0 +1,1 @@
+This explanation shows you how you can set up the API included in this project on a free hosting provider called [Vercel](https://vercel.com/).
