@@ -5,7 +5,7 @@ This explanation shows you how you can set up the API included in this project o
 3. You will then be asked to configure the project.
    - `FRAMEWORK PRESET`: `Other`
    - `ROOT DIRECTORY`: Select the `api/` folder
-   - In order for the API to know where to find your repository you need to set some `Environment Variables`:
+   - `Environment Variables`: In order for the API to know where to find your repository you need to set some variables.
       - `GITHUB_TOKEN`: Your generated token to allow the server to access your repository. [GitHub new Personal Access Token](https://github.com/settings/tokens/new)
       - `GITHUB_USERNAME`: Your GitHub username
       - `GITHUB_REPOSITORY`: The name of your repository
