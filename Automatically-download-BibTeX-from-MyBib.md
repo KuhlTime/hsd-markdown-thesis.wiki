@@ -13,3 +13,5 @@ For this to function properly, you need to extract the following information fro
    document.cookie
    ```
    Once done, replace the `<YOUR-COOKIE>` placeholder with the output of the execution.
+
+This only applies to local development for now and is not yet implemented in the GitHub Action pipeline.
